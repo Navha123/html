@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram Login</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto:wght@300;400;500&display=swap"
+        rel="stylesheet">
+
+    <style>
+        body {
+            background: #000;
+            font-family: "Roboto", sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            color: white;
+        }
+
+        .container {
+            text-align: center;
+            width: 350px;
+        }
+
+        .logo {
+            font-family: "Pacifico", cursive;
+            font-size: 48px;
+            margin-bottom: 30px;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin: 6px 0;
+            background: #121212;
+            border: 1px solid #333;
+            border-radius: 6px;
+            color: white;
+            font-size: 14px;
+        }
+
+        input::placeholder {
+            color: #888;
+        }
+
+        .login-btn {
+            width: 100%;
+            padding: 12px;
+            margin-top: 10px;
+            background: #3855f8;
+            border: none;
+            border-radius: 6px;
+            color: white;
+            font-weight: 500;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        .line-box {
+            display: flex;
+            align-items: center;
+            margin: 20px 0;
+        }
+
+        .line {
+            height: 1px;
+            background: #333;
+            flex: 1;
+        }
+
+        .or-text {
+            margin: 0 10px;
+            color: #777;
+            font-size: 12px;
+        }
+
+        .fb-login {
+            color: #0095f6;
+            font-weight: 500;
+            margin-top: 10px;
+            cursor: pointer;
+        }
+
+        .forgot {
+            color: #ddd;
+            font-size: 13px;
+            margin-top: 15px;
+            cursor: pointer;
+        }
+
+        .signup {
+            margin-top: 40px;
+            font-size: 14px;
+        }
+
+        .signup a {
+            color: #0095f6;
+            text-decoration: none;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="logo">INSTAGRAM</div>
+
+        <input type="text" placeholder="Phone number, username, or email">
+        <input type="password" placeholder="Password">
+
+        <button class="login-btn">Log in</button>
+
+        <div class="line-box">
+            <div class="line"></div>
+            <div class="or-text">OR</div>
+            <div class="line"></div>
+        </div>
+
+        <div class="fb-login">🔵 Log in with Facebook</div>
+
+        <div class="forgot">Forgot password?</div>
+
+        <div class="signup">
+            Don't have an account? <a href="signup.html">Sign up</a>
+        </div>
+    </div>
+
+</body>
+
+</html>
